@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/lblNombreProductoViewModel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TextView" />
+
+        <TextView
+            android:id="@+id/lblCantidadProductoViewModel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TextView" />
+
+        <TextView
+            android:id="@+id/lblPrecioProductoViewModel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TextView" />
+
+        <TextView
+            android:id="@+id/lblTotalProductoViewModel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TextView" />
+
+        <Button
+            android:id="@+id/btnEditarProductoViewModel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="editar" />
+
+        <Button
+            android:id="@+id/btnEliminarProductoViewModel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="eliminar" />
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
